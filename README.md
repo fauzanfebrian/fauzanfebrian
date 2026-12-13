@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Valar Dohaeris; <strong>I'm Fauzan. Software Engineer.</strong></h1>
-  <p>Currently banging my head against the kernel until it makes sense.</p>
+  <p>I bang my head against the Linux kernel until it makes sense.</p>
   <p>
     <a href="mailto:fauzanfebriann@gmail.com" rel="me">Send an Email</a> •
     <a href="https://fauzanfebrian.my.id/" rel="me">Website</a> •
@@ -9,21 +9,15 @@
   </p>
 </div>
 
----
-
-I solve problems with code, mostly because I caused them in the first place.
-
-I focus on bridging the gap between high-level distributed systems and the underlying infrastructure that actually runs them. I don't believe in magic code. I believe in digging into the fundamentals until the magic is gone.
-
----
+I solve problems with code, mostly because I caused them in the first place. I trace distributed systems down to the OS syscalls, network packets, and memory layouts beneath them. Black-box abstractions hide failure modes, so I inspect source code and byte layouts instead.
 
 ## Processes
 
-Bridging the gap between "It works" and "I know *why* it works." I’ve centralized my documentation in the **[Engineering Journey](https://github.com/fauzanfebrian/engineering-journey)** monorepo, mapping the stack from logic gates to cloud infrastructure.
+I document how software executes from logic gates to cloud infrastructure in my **[Engineering Journey](https://github.com/fauzanfebrian/engineering-journey)** monorepo. Each note replaces black-box assumptions with reproducible code and execution traces.
 
-- **Layer 1: The Hardware (Nand2Tetris):** Demystifying the CPU. Built an assembler and VM translator to understand exactly how code becomes electricity.
-- **Layer 2: The Kernel (XV6 & Linux):** The playground. Successfully recreated Go routines in C using RISC-V pipe syscalls and wrote my first Linux kernel module.
-- **Layer 3: The Application (C & Open Source):** Mastering manual memory management and contributing to the real world (Merged PR for **[Nextcloud Server](https://github.com/nextcloud/server/pull/55992)**).
+- On hardware in Nand2Tetris, I built a Hack assembler and VM translator to map symbolic instructions to binary machine code.
+- Inside XV6 and Linux, I implemented goroutine-style concurrency in C with RISC-V pipe syscalls and loaded a Linux kernel module.
+- For user-space systems, I manage heap allocations manually in C and merged a pull request into **[Nextcloud Server](https://github.com/nextcloud/server/pull/55992)**.
 
 ## Tools
 
@@ -38,7 +32,7 @@ Bridging the gap between "It works" and "I know *why* it works." I’ve centrali
 
 ## Logs
 
-I don't claim skills. I show logs. Real-time activity from my GitHub.
+My GitHub commit history records what I build and ship. This feed updates automatically with my latest public repository activity.
 
 <!--START_SECTION:system_logs-->
 - **[@fauzanfebrian](https://github.com/fauzanfebrian)** pushed to [fauzanfebrian/spotify](https://github.com/fauzanfebrian/spotify) (Nov 08) — Add GNU AGPL v3 License [`bd8d6af`](https://github.com/fauzanfebrian/spotify/commit/bd8d6afcffed3c736a1bb0be772bcc5daa86b85b)
