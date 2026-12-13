@@ -9,7 +9,11 @@
   </p>
 </div>
 
+---
+
 I solve problems with code, mostly because I caused them in the first place. I trace distributed systems down to the OS syscalls, network packets, and memory layouts beneath them. Black-box abstractions hide failure modes, so I inspect source code and byte layouts instead.
+
+---
 
 ## Processes
 
