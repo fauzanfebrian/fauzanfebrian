@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Valar Dohaeris; <strong>I'm Fauzan. Software Engineer.</strong></h1>
-  <p>I bang my head against the Linux kernel until it makes sense.</p>
+  <p>Currently banging my head against the kernel until it makes sense.</p>
   <p>
     <a href="mailto:fauzanfebriann@gmail.com" rel="me">Send an Email</a> •
     <a href="https://fauzanfebrian.my.id/" rel="me">Website</a> •
